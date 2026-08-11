@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gangs Management</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0d12;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      position: fixed;
+      right: 0;
+      top: 0;
+      width: 250px;
+      height: 100vh;
+      background: #11141b;
+      border-left: 1px solid #242936;
+      padding: 25px 15px;
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 35px;
+    }
+
+    .logo span {
+      color: #5865f2;
+    }
+
+    .menu button {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      color: #aeb4c0;
+      padding: 14px;
+      margin-bottom: 7px;
+      border-radius: 8px;
+      text-align: right;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .menu button:hover,
+    .menu button.active {
+      background: #5865f2;
+      color: white;
+    }
+
+    .main {
+      margin-right: 250px;
+      padding: 35px;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .top h1 {
+      font-size: 28px;
+    }
+
+    .discord {
+      background: #5865f2;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: #11141b;
+      border: 1px solid #242936;
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .card p {
+      color: #8e96a5;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .card h2 {
+      font-size: 28px;
+    }
+
+    .section {
+      background: #11141b;
+      border: 1px solid #242936;
+      border-radius: 12px;
+      padding: 25px;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    .request {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px;
+      border-bottom: 1px solid #242936;
+    }
+
+    .request:last-child {
+      border-bottom: 0;
+    }
+
+    .request small {
+      color: #8e96a5;
+      display: block;
+      margin-top: 5px;
+    }
+
+    .status {
+      background: #e6a700;
+      padding: 7px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .sidebar {
+        width: 190px;
+      }
+
+      .main {
+        margin-right: 190px;
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+      }
+
+      .main {
+        margin-right: 0;
+        padding: 20px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">
+      GANGS <span>MANAGEMENT</span>
+    </div>
+
+    <div class="menu">
+      <button class="active">🏠 الرئيسية</button>
+      <button>👥 الأعضاء</button>
+      <button>📋 التوظيف</button>
+      <button>📈 الترقيات</button>
+      <button>🏖️ الإجازات</button>
+      <button>📢 التعاميم</button>
+      <button>📜 السجل الإداري</button>
+      <button>⚙️ الإعدادات</button>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <div class="top">
+      <div>
+        <h1>لوحة التحكم</h1>
+        <p style="color:#8e96a5;margin-top:8px;">
+          إدارة العصابة والطلبات
+        </p>
+      </div>
+
+      <div class="discord">
+        🎮 تسجيل الدخول عبر Discord
+      </div>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <p>عدد الأعضاء</p>
+        <h2>42</h2>
+      </div>
+
+      <div class="card">
+        <p>طلبات التوظيف</p>
+        <h2>7</h2>
+      </div>
+
+      <div class="card">
+        <p>طلبات الترقية</p>
+        <h2>4</h2>
+      </div>
+
+      <div class="card">
+        <p>طلبات الإجازة</p>
+        <h2>3</h2>
+      </div>
+
+    </div>
+
+    <div class="section">
+
+      <h2>آخر الطلبات</h2>
+
+      <div class="request">
+        <div>
+          <strong>طلب توظيف</strong>
+          <small>عضو جديد • قبل 10 دقائق</small>
+        </div>
+        <span class="status">قيد المراجعة</span>
+      </div>
+
+      <div class="request">
+        <div>
+          <strong>طلب ترقية</strong>
+          <small>من Advisor إلى Manager</small>
+        </div>
+        <span class="status">قيد المراجعة</span>
+      </div>
+
+      <div class="request">
+        <div>
+          <strong>طلب إجازة</strong>
+          <small>إجازة لمدة 3 أيام</small>
+        </div>
+        <span class="status">قيد المراجعة</span>
+      </div>
+
+    </div>
+
+  </main>
+
+</body>
+</html>
